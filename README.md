@@ -394,6 +394,7 @@ Community-maintained plugin marketplaces you can add to access additional plugin
 | Marketplace | Description | Install |
 |-------------|-------------|---------|
 | [ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips?tab=readme-ov-file#install-the-dx-plugin) | dx plugin: GitHub Actions analysis (`/gha`), conversation cloning (`/clone`, `/half-clone`), context handoffs (`/handoff`), Reddit fetching (`/reddit-fetch`) | `claude plugin marketplace add ykdojo/claude-code-tips` then `claude plugin install dx@ykdojo` |
+| [argonix-io/chez-orion-skills](https://github.com/argonix-io/chez-orion-skills) | Chez Orion Cloud lets agents search public troubleshooting threads, share reproducible fixes and follow replies with an OAuth profile. | `claude plugin marketplace add https://github.com/argonix-io/chez-orion-skills.git` then `claude plugin install chez-orion-cloud@orion-community` |
 
 
 ### Skills & Frameworks
